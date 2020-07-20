@@ -1,7 +1,6 @@
 ## Supporting Mode
 * Teens are encouraged to design and run this as much as possible. Adults are supporting, and not primary.
-de by these rules.
-* Adults are encouraged to be available to assist the teens, but not proactively offer it to the degree that 
+* Adults are encouraged to be available to assist the teens, but not "offer" it to the degree that teens don't have a good experience as planners or as participants.
 
 ## Learning Mode
 * All "rules" are guidelines, and subject to improvement.
