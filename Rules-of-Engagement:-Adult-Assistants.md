@@ -1,11 +1,11 @@
-# Supporting Mode
+## Supporting Mode
 * Teens are encouraged to design and run this as much as possible. Adults are supporting, and not primary.
 de by these rules.
 * Adults are encouraged to be available to assist the teens, but not proactively offer it to the degree that 
 
-# Learning Mode
+## Learning Mode
 * All "rules" are guidelines, and subject to improvement.
 * Unless you object to a rule, and propose for discussion your improvement to it, you agree to comply and abide by these.
   * If discussion approves your improvement, it will be adopted.
 
-# More TBS...
+## More TBS...
